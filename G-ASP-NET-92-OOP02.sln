@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37516.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G-ASP-NET-92-OOP02", "G-ASP-NET-92-OOP02\G-ASP-NET-92-OOP02.csproj", "{D28A1FFE-7E83-4E2E-9B9A-587B3CE8E3F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D28A1FFE-7E83-4E2E-9B9A-587B3CE8E3F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D28A1FFE-7E83-4E2E-9B9A-587B3CE8E3F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D28A1FFE-7E83-4E2E-9B9A-587B3CE8E3F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D28A1FFE-7E83-4E2E-9B9A-587B3CE8E3F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D6744008-86AE-417A-BDE0-B82CE62383E2}
+	EndGlobalSection
+EndGlobal
